@@ -1,0 +1,148 @@
+[2026-04-16 04:26:09] This is codeql dataset import -J-Xmx1179M --verbosity=progress --logdir=/home/kali/codeql-lab/my-python-db/log --dbscheme=/home/kali/codeql-home/codeql/python/semmlecode.python.dbscheme -- /home/kali/codeql-lab/my-python-db/db-python /home/kali/codeql-lab/my-python-db/trap/python
+[2026-04-16 04:26:09] Clearing disk cache since the version file /home/kali/codeql-lab/my-python-db/db-python/default/cache/version does not exist
+[2026-04-16 04:26:09] Tuple pool not found. Clearing relations with cached strings
+[2026-04-16 04:26:09] Trimming disk cache at /home/kali/codeql-lab/my-python-db/db-python/default/cache in mode clear.
+[2026-04-16 04:26:09] Sequence stamp origin is -5924615458624631967
+[2026-04-16 04:26:09] Pausing evaluation to hard-clear memory at sequence stamp o+0
+[2026-04-16 04:26:09] Unpausing evaluation
+[2026-04-16 04:26:09] Pausing evaluation to quickly trim disk at sequence stamp o+1
+[2026-04-16 04:26:09] Unpausing evaluation
+[2026-04-16 04:26:09] Pausing evaluation to zealously trim disk at sequence stamp o+2
+[2026-04-16 04:26:09] Unpausing evaluation
+[2026-04-16 04:26:09] Trimming completed (20ms): Purged everything.
+[2026-04-16 04:26:09] Scanning for files in /home/kali/codeql-lab/my-python-db/trap/python
+[2026-04-16 04:26:09] Found 10 TRAP files (453.12 KiB)
+[2026-04-16 04:26:09] [PROGRESS] dataset import> Importing TRAP files
+[2026-04-16 04:26:09] Importing $files.REksactl17_o36wxqNA7WaF2dAI=.trap.gz (1 of 10)
+[2026-04-16 04:26:09] Importing $flags.kPboFXoZfQXzgyOmcB5GUkGtKhw=.trap.gz (2 of 10)
+[2026-04-16 04:26:09] Importing $interpreter3.dHqWXOICkRkrSmqf2TfMW2FSev4=.trap.gz (3 of 10)
+[2026-04-16 04:26:10] Importing $stdlib_33.ggj9rfnc9nV-EkbT8uASeZh9rn4=.trap (4 of 10)
+[2026-04-16 04:26:10] Importing codeql-pack.lock.yml.trap.gz (5 of 10)
+[2026-04-16 04:26:10] Importing codeql-database.yml.trap.gz (6 of 10)
+[2026-04-16 04:26:10] Importing qlpack.yml.trap.gz (7 of 10)
+[2026-04-16 04:26:10] Importing metadata.trap.gz (8 of 10)
+[2026-04-16 04:26:10] Importing sqlite3.WHeLVxIHB1Iqu3-XaxSyS-wRIhc=.trap.gz (9 of 10)
+[2026-04-16 04:26:10] Importing vuln.py.EcJFpOC3wS7Rrpjf6VYziXZ_RsU=.trap.gz (10 of 10)
+[2026-04-16 04:26:10] [PROGRESS] dataset import> Merging relations
+[2026-04-16 04:26:10] Merging 1 fragment for 'files'.
+[2026-04-16 04:26:10] Merged 37 bytes for 'files'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'folders'.
+[2026-04-16 04:26:10] Merged 46 bytes for 'folders'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'containerparent'.
+[2026-04-16 04:26:10] Merged 56 bytes for 'containerparent'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_flags_versioned'.
+[2026-04-16 04:26:10] Merged 186 bytes for 'py_flags_versioned'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_cobjects'.
+[2026-04-16 04:26:10] Merged 4422 bytes (4.32 KiB) for 'py_cobjects'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_cobjecttypes'.
+[2026-04-16 04:26:10] Merged 4711 bytes (4.60 KiB) for 'py_cobjecttypes'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_cobject_sources'.
+[2026-04-16 04:26:10] Merged 6595 bytes (6.44 KiB) for 'py_cobject_sources'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_cobjectnames'.
+[2026-04-16 04:26:10] Merged 5638 bytes (5.51 KiB) for 'py_cobjectnames'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_cmembers_versioned'.
+[2026-04-16 04:26:10] Merged 6475 bytes (6.32 KiB) for 'py_cmembers_versioned'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_special_objects'.
+[2026-04-16 04:26:10] Merged 135 bytes for 'py_special_objects'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_citems'.
+[2026-04-16 04:26:10] Merged 539 bytes for 'py_citems'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'ext_rettype'.
+[2026-04-16 04:26:10] Merged 4050 bytes (3.96 KiB) for 'ext_rettype'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'ext_argtype'.
+[2026-04-16 04:26:10] Merged 6814 bytes (6.65 KiB) for 'ext_argtype'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'ext_argreturn'.
+[2026-04-16 04:26:10] Merged 41 bytes for 'ext_argreturn'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'ext_proptype'.
+[2026-04-16 04:26:10] Merged 343 bytes for 'ext_proptype'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'yaml_scalars'.
+[2026-04-16 04:26:10] Merged 293 bytes for 'yaml_scalars'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'yaml'.
+[2026-04-16 04:26:10] Merged 1014 bytes for 'yaml'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'locations_default'.
+[2026-04-16 04:26:10] Merged 858 bytes for 'locations_default'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'yaml_locations'.
+[2026-04-16 04:26:10] Merged 315 bytes for 'yaml_locations'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'sourceLocationPrefix'.
+[2026-04-16 04:26:10] Merged 17 bytes for 'sourceLocationPrefix'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_Modules'.
+[2026-04-16 04:26:10] Merged 19 bytes for 'py_Modules'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_module_path'.
+[2026-04-16 04:26:10] Merged 31 bytes for 'py_module_path'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_flow_bb_node'.
+[2026-04-16 04:26:10] Merged 186 bytes for 'py_flow_bb_node'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_scope_flow'.
+[2026-04-16 04:26:10] Merged 76 bytes for 'py_scope_flow'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'locations_ast'.
+[2026-04-16 04:26:10] Merged 273 bytes for 'locations_ast'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'variable'.
+[2026-04-16 04:26:10] Merged 78 bytes for 'variable'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_extracted_version'.
+[2026-04-16 04:26:10] Merged 27 bytes for 'py_extracted_version'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_stmt_lists'.
+[2026-04-16 04:26:10] Merged 46 bytes for 'py_stmt_lists'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_stmts'.
+[2026-04-16 04:26:10] Merged 83 bytes for 'py_stmts'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_scopes'.
+[2026-04-16 04:26:10] Merged 85 bytes for 'py_scopes'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_alias_lists'.
+[2026-04-16 04:26:10] Merged 33 bytes for 'py_alias_lists'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_aliases'.
+[2026-04-16 04:26:10] Merged 43 bytes for 'py_aliases'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_exprs'.
+[2026-04-16 04:26:10] Merged 188 bytes for 'py_exprs'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_ints'.
+[2026-04-16 04:26:10] Merged 30 bytes for 'py_ints'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_strs'.
+[2026-04-16 04:26:10] Merged 77 bytes for 'py_strs'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_bools'.
+[2026-04-16 04:26:10] Merged 32 bytes for 'py_bools'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_variables'.
+[2026-04-16 04:26:10] Merged 69 bytes for 'py_variables'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_expr_contexts'.
+[2026-04-16 04:26:10] Merged 102 bytes for 'py_expr_contexts'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_arguments'.
+[2026-04-16 04:26:10] Merged 33 bytes for 'py_arguments'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_expr_lists'.
+[2026-04-16 04:26:10] Merged 77 bytes for 'py_expr_lists'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_Functions'.
+[2026-04-16 04:26:10] Merged 33 bytes for 'py_Functions'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_parameter_lists'.
+[2026-04-16 04:26:10] Merged 33 bytes for 'py_parameter_lists'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_exports'.
+[2026-04-16 04:26:10] Merged 31 bytes for 'py_exports'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_successors'.
+[2026-04-16 04:26:10] Merged 101 bytes for 'py_successors'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_idoms'.
+[2026-04-16 04:26:10] Merged 101 bytes for 'py_idoms'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_ssa_var'.
+[2026-04-16 04:26:10] Merged 47 bytes for 'py_ssa_var'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_ssa_defn'.
+[2026-04-16 04:26:10] Merged 45 bytes for 'py_ssa_defn'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_ssa_use'.
+[2026-04-16 04:26:10] Merged 53 bytes for 'py_ssa_use'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_scope_location'.
+[2026-04-16 04:26:10] Merged 36 bytes for 'py_scope_location'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_codelines'.
+[2026-04-16 04:26:10] Merged 35 bytes for 'py_codelines'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_commentlines'.
+[2026-04-16 04:26:10] Merged 35 bytes for 'py_commentlines'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_docstringlines'.
+[2026-04-16 04:26:10] Merged 35 bytes for 'py_docstringlines'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_alllines'.
+[2026-04-16 04:26:10] Merged 35 bytes for 'py_alllines'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'numlines'.
+[2026-04-16 04:26:10] Merged 46 bytes for 'numlines'.
+[2026-04-16 04:26:10] Merging 1 fragment for 'py_locations'.
+[2026-04-16 04:26:10] Merged 113 bytes for 'py_locations'.
+[2026-04-16 04:26:10] Saving string and id pools to disk.
+[2026-04-16 04:26:10] Finished importing TRAP files.
+[2026-04-16 04:26:10] Read 956.34 KiB of uncompressed TRAP data.
+[2026-04-16 04:26:10] Uncompressed relation data size: 188.22 KiB
+[2026-04-16 04:26:10] Relation data size: 43.90 KiB (merge rate: 482.02 KiB/s)
+[2026-04-16 04:26:10] String pool size: 2.08 MiB
+[2026-04-16 04:26:10] ID pool size: 1.09 MiB
+[2026-04-16 04:26:10] [PROGRESS] dataset import> Finished writing database (relations: 43.90 KiB; string pool: 2.08 MiB).
+[2026-04-16 04:26:10] Pausing evaluation to close the cache at sequence stamp o+113
+[2026-04-16 04:26:10] The disk cache is freshly trimmed; leave it be.
+[2026-04-16 04:26:10] Unpausing evaluation
+[2026-04-16 04:26:10] Terminating normally.

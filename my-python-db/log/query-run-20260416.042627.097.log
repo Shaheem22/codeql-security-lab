@@ -1,0 +1,10 @@
+[2026-04-16 04:26:27] This is codeql query run --database=/home/kali/codeql-lab/my-python-db /home/kali/codeql-lab/SqlInjection.ql
+[2026-04-16 04:26:27] Log file was started late.
+[2026-04-16 04:26:27] Calling plumbing command: codeql resolve ram --dataset=/home/kali/codeql-lab/my-python-db/db-python --format=json
+[2026-04-16 04:26:27] [PROGRESS] resolve ram> Stringpool size measured as 2179482
+[2026-04-16 04:26:27] Plumbing command codeql resolve ram completed:
+                      [
+                        "-J-Xmx1376M"
+                      ]
+[2026-04-16 04:26:27] Chaining via /tmp/codeql.Isr56ztG to plumbing: execute queries -J-Xmx1376M --verbosity=progress --logdir=/home/kali/codeql-lab/my-python-db/log --evaluator-log-level=5 --warnings=show --qlconfig-file=/home/kali/codeql-lab/qlconfig.yml --dynamic-join-order-mode=none -- /home/kali/codeql-lab/my-python-db/db-python path:/home/kali/codeql-lab/SqlInjection.ql
+[2026-04-16 04:26:27] Exiting with code 70

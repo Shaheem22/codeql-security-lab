@@ -1,0 +1,12 @@
+---
+sourceLocationPrefix: /home/kali/codeql-lab
+baselineLinesOfCode: 9
+unicodeNewlines: false
+columnKind: utf32
+primaryLanguage: python
+creationMetadata:
+  cliVersion: 2.25.1
+  creationTime: 2026-04-16T08:26:05.563299406Z
+overlayBaseDatabase: false
+overlayDatabase: false
+finalised: true

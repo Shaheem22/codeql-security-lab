@@ -1,0 +1,2 @@
+{"timestamp":"2026-04-16T04:26:05.550071136-04:00","source":{"id":"cli/file-coverage-baseline","name":"File coverage baseline telemetry"},"visibility":{"cliSummaryTable":false,"statusPage":false,"telemetry":true},"attributes":{"durationMilliseconds":127}}
+{"timestamp":"2026-04-16T04:26:05.553572813-04:00","source":{"id":"cli/platform","name":"Platform"},"visibility":{"cliSummaryTable":false,"statusPage":false,"telemetry":true},"attributes":{"version":"6.16.8+kali-amd64","arch":"amd64","name":"Linux"}}
