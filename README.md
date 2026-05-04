@@ -1,6 +1,6 @@
 # CodeQL Security Lab — SQL Injection Detection
 
-> **Course:** Secure Software Design (CY321) — Lab  
+> **Course:** Secure Software Design (CY321L) — Lab  
 > **Institution:** GIKI  
 > **Status:** Complete
 
@@ -98,5 +98,5 @@ Results will show file paths, line numbers, and the taint flow path from source 
 
 ## Course
 
-Secure Software Design — CY321  
+Secure Software Design Lab — CY321L  
 Ghulam Ishaq Khan Institute of Engineering Sciences and Technology (GIKI)
